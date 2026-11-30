@@ -1,0 +1,26 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "spacetech.axco.work"
+        }
+      ],
+      "destination": "https://www.axco.work/#spacetech",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "physical-ai.axco.work"
+        }
+      ],
+      "destination": "https://www.axco.work/#physical",
+      "permanent": false
+    }
+  ]
+}
