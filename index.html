@@ -8,13 +8,13 @@
 <meta property="og:title" content="AXCO — 공간에 AI를 더하고, 사람과 문화를 잇습니다">
 <meta property="og:description" content="AI·AX 교육(AI Bunker), 공간의 기술과 예술(SpaceTech), 로보틱스(Physical AI)">
 <meta property="og:url" content="https://axco.work">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050507'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23f5f5f7' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23D99565'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M6 9C13 9 19 23 26 23M6 23C13 23 19 9 26 9' fill='none' stroke='%2378F444' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:dark;
  --bg:#050507;--bg2:#0c0d10;--fg:#f5f5f7;--dim:#7c8088;--line:#1a1c20;--line2:#2a2d33;
- --silver:#c9ccd1;--copper:#d99565;--celadon:#8fc1ae;
+ --silver:#c9ccd1;--copper:#78f444;--celadon:#8fc1ae;
  --disp:"Syne",Pretendard,"Noto Sans KR",sans-serif;
  --kr:Pretendard,"Pretendard Variable","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
  --serif:"Cormorant Garamond",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
@@ -32,7 +32,9 @@ i.s{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--silve
 header{position:fixed;inset:0 0 auto;z-index:10;background:linear-gradient(var(--bg),#050507cc 70%,transparent)}
 .nav{display:flex;align-items:center;gap:24px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:700;font-size:17px;letter-spacing:.12em}
-.logo svg{width:26px;height:26px}
+.logo .lg{height:24px;width:auto;color:var(--fg)}
+.hero h1 .lg{display:block;width:min(100%,980px);height:auto;color:var(--fg)}
+.fg .lg{height:28px;width:auto;color:var(--fg)}
 .menu{display:flex;gap:28px;margin:0 auto}
 .menu a{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);padding:12px 0}
 .menu a:hover,.menu a:focus-visible{color:var(--fg)}
@@ -136,7 +138,7 @@ td.t{color:var(--silver)}
 .road span{color:var(--dim);font-size:15px}
 @media(max-width:760px){.road{grid-template-columns:1fr 1fr;row-gap:28px}}
 .reserve{padding:clamp(100px,14vw,190px) 0;text-align:center;position:relative;overflow:hidden;border-top:1px solid var(--line)}
-.reserve::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 40% 60% at 50% 0%,#d9956522,transparent 70%)}
+.reserve::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 40% 60% at 50% 0%,#78f44422,transparent 70%)}
 .reserve h2{font-size:clamp(42px,8vw,120px);text-transform:uppercase;letter-spacing:-.04em;line-height:.92;position:relative}
 .reserve h2 i.s{text-transform:none;font-size:.7em}
 .reserve p.kr{position:relative;color:var(--silver);font-size:18px;margin:28px auto 36px;max-width:40ch}
@@ -156,7 +158,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px}
 </head>
 <body>
 <header><div class="wrap nav">
- <a class="logo" href="#top" aria-label="AXCO 홈"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11.5" fill="none" stroke="#f5f5f7" stroke-width="1.3"/><path d="M6 19 13 6l7 13M9.5 14h7" fill="none" stroke="#f5f5f7" stroke-width="1.6"/></svg>AXCO</a>
+ <a class="logo" href="#top" aria-label="AXCO 홈"><svg class="lg" viewBox="52 58 656 140" role="img" aria-label="AXCO"><g fill="none" stroke-width="11" stroke-linecap="round"><circle cx="122" cy="128" r="62" stroke="currentColor"/><path d="M184 84 V150 Q184 190 228 190" stroke="currentColor"/><path d="M216 66 C296 66 336 190 416 190 M228 190 C300 190 336 66 416 66" stroke="#78F444"/><path d="M548 84 A62 62 0 1 0 548 172 C566 150 580 70 640 66" stroke="currentColor"/><circle cx="640" cy="128" r="62" stroke="currentColor"/></g></svg></a>
  <nav class="menu" aria-label="주 메뉴"><a href="#brands">Brands</a><a href="#bunker">AI Bunker</a><a href="#spacetech">SpaceTech</a><a href="#physical">Physical AI</a><a href="#team">Team</a></nav>
  <a class="ob" href="#contact">Contact ↗</a>
 </div></header>
@@ -164,8 +166,8 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px}
 <main id="top">
 <section class="hero"><div class="wrap">
  <p class="meta mono"><span class="dot pulse"></span>Seoul · Est. 2026 <span style="color:var(--line2)">/</span> <b>Three brands, one line</b></p>
- <h1>AXCO <i class="s">with</i><br>Co—Work</h1>
- <p class="no">N°03/AX</p>
+ <h1><svg class="lg" viewBox="52 58 656 140" role="img" aria-label="AXCO 에이엑스코"><g fill="none" stroke-width="11" stroke-linecap="round"><circle cx="122" cy="128" r="62" stroke="currentColor"/><path d="M184 84 V150 Q184 190 228 190" stroke="currentColor"/><path d="M216 66 C296 66 336 190 416 190 M228 190 C300 190 336 66 416 66" stroke="#78F444"/><path d="M548 84 A62 62 0 1 0 548 172 C566 150 580 70 640 66" stroke="currentColor"/><circle cx="640" cy="128" r="62" stroke="currentColor"/></g></svg></h1>
+ <p class="no">AI <i class="s" style="color:var(--silver)">with</i> Co—work</p>
  <p class="kr">공간에 AI를 더하고, 사람과 문화를 잇습니다.</p>
  <div class="stage">
   <svg viewBox="0 0 1240 360" role="img" aria-label="AI Bunker, SpaceTech, Physical AI 세 노선이 AXCO 환승역에서 만나는 노선도">
@@ -230,7 +232,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px}
     <path d="M330 110 H500"/><path d="M730 110 H900"/><path d="M1010 170 Q1010 270 600 270 Q190 270 190 175"/>
    </g>
    <g text-anchor="middle">
-    <circle cx="190" cy="110" r="62" fill="none" stroke="#d99565" stroke-width="2"/><text x="190" y="104" font-size="20" font-weight="700">배운다</text><text x="190" y="130" font-size="13" class="m">AI BUNKER</text>
+    <circle cx="190" cy="110" r="62" fill="none" stroke="#78f444" stroke-width="2"/><text x="190" y="104" font-size="20" font-weight="700">배운다</text><text x="190" y="130" font-size="13" class="m">AI BUNKER</text>
     <circle cx="615" cy="110" r="62" fill="none" stroke="#c9ccd1" stroke-width="2"/><text x="615" y="104" font-size="20" font-weight="700">만든다</text><text x="615" y="130" font-size="13" class="m">PHYSICAL AI</text>
     <circle cx="1010" cy="110" r="62" fill="none" stroke="#8fc1ae" stroke-width="2"/><text x="1010" y="104" font-size="20" font-weight="700">경험한다</text><text x="1010" y="130" font-size="13" class="m">SPACETECH</text>
     <text x="415" y="96" font-size="14" fill="#c9ccd1">수료생 → 개발 팀</text>
@@ -251,12 +253,12 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px}
    <g fill="#0f1116" stroke="#2a2d33">
     <rect x="20" y="240" width="270" height="70"/><rect x="310" y="180" width="270" height="130"/><rect x="600" y="110" width="270" height="200"/><rect x="890" y="30" width="290" height="280"/>
    </g>
-   <g fill="#d99565"><rect x="20" y="238" width="270" height="3"/><rect x="310" y="178" width="270" height="3"/><rect x="600" y="108" width="270" height="3"/><rect x="890" y="28" width="290" height="3"/></g>
+   <g fill="#78f444"><rect x="20" y="238" width="270" height="3"/><rect x="310" y="178" width="270" height="3"/><rect x="600" y="108" width="270" height="3"/><rect x="890" y="28" width="290" height="3"/></g>
    <text x="40" y="270" class="m" font-size="12">ENTRY · 3H</text><text x="40" y="296" font-size="20" font-weight="700">원데이 AI 체험</text>
    <text x="330" y="210" class="m" font-size="12">L1 · 4주</text><text x="330" y="238" font-size="20" font-weight="700">AI 기초반</text><text x="330" y="264" font-size="14" fill="#c9ccd1">나만의 AI 업무 루틴</text>
    <text x="620" y="140" class="m" font-size="12">L2 · 6주</text><text x="620" y="168" font-size="20" font-weight="700">AI Builder</text><text x="620" y="194" font-size="14" fill="#c9ccd1">자동화 · 에이전트 · 웹앱</text>
    <text x="910" y="60" class="m" font-size="12">L3 · 8주</text><text x="910" y="88" font-size="20" font-weight="700">AI PM · AX 컨설턴트</text><text x="910" y="114" font-size="14" fill="#c9ccd1">PRD · 프로토타입 · 진단보고서</text>
-   <text x="910" y="290" font-size="14" fill="#d99565">→ 실제 프로젝트 참여</text>
+   <text x="910" y="290" font-size="14" fill="#78f444">→ 실제 프로젝트 참여</text>
   </svg>
  </figure>
  <figure class="wide"><img class="ph" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=70&auto=format&fit=crop" alt="노트북을 펴고 함께 작업하는 테이블" loading="lazy"><figcaption class="mono">Practice over lecture · 매 회차 결과물 하나</figcaption></figure>
@@ -368,16 +370,16 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px}
  <p class="mono" style="position:relative">Courses · Team training · Space partnership</p>
  <h2 style="margin-top:24px">The <i class="s">next</i><br>line is yours.</h2>
  <p class="kr">교육 · 기업 AX · 공간 제휴 — 전화·문자로 문의하세요.</p>
- <div class="row"><a class="sb" href="tel:01047390704">010-4739-0704 →</a><a class="ob" href="https://ai-bunker.axco.work">AI Bunker 과정 ↗</a></div>
+ <div class="row"><a class="sb" href="tel:01047390704">010-4739-0704 →</a><a class="ob" href="mailto:ph.hong@axco.com">ph.hong@axco.com ↗</a><a class="ob" href="https://ai-bunker.axco.work">AI Bunker 과정 ↗</a></div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
  <div class="fg">
-  <div><a class="logo" href="#top" style="padding:0">AXCO</a><p>에이엑스코 — 공간에 AI를 더하고, 사람과 문화를 잇습니다.</p></div>
+  <div><a class="logo" href="#top" style="padding:0" aria-label="AXCO 홈"><svg class="lg" viewBox="52 58 656 140" role="img" aria-label="AXCO"><g fill="none" stroke-width="11" stroke-linecap="round"><circle cx="122" cy="128" r="62" stroke="currentColor"/><path d="M184 84 V150 Q184 190 228 190" stroke="currentColor"/><path d="M216 66 C296 66 336 190 416 190 M228 190 C300 190 336 66 416 66" stroke="#78F444"/><path d="M548 84 A62 62 0 1 0 548 172 C566 150 580 70 640 66" stroke="currentColor"/><circle cx="640" cy="128" r="62" stroke="currentColor"/></g></svg></a><p>에이엑스코 — 공간에 AI를 더하고, 사람과 문화를 잇습니다.</p></div>
   <div><h4>Brands</h4><a href="https://ai-bunker.axco.work">AI Bunker</a><a href="https://spacetech.axco.work">SpaceTech</a><a href="https://physical-ai.axco.work">Physical AI</a></div>
   <div><h4>Work with us</h4><a href="#bunker">교육 수강</a><a href="#bunker">기업 AX 교육</a><a href="#spacetech">공간 협업</a><a href="https://tally.so/r/PdaZ7e">팀원 지원</a></div>
-  <div><h4>Contact</h4><span>010-4739-0704</span><span>전화 · 문자</span><span>서울 종로 · 신촌 일대</span></div>
+  <div><h4>Contact</h4><span>+82 10 4739 0704</span><a href="mailto:ph.hong@axco.com">ph.hong@axco.com</a><span>서울 종로구 종로1길 50<br>더케이트윈타워 B동 2층</span></div>
  </div>
  <div class="legal mono"><span>© 2026 AXCO · Photos: Unsplash</span><span>axco.work</span></div>
 </div></footer>
